@@ -1,0 +1,56 @@
+.dashboard {
+  text-align: left;
+  font: 0.9rem/1.45 var(--sans);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.dashboard h2 { margin: 30px 0 12px; letter-spacing: -.5px; }
+.dashboard header h2 { margin: 0; }
+.dashboard header { margin-bottom: 18px; }
+.dashboard button {
+  border: 1px solid var(--accent-border);
+  background: var(--accent-bg);
+  color: var(--text-h);
+  padding: 8px 14px;
+  border-radius: 9px;
+  font: inherit;
+  cursor: pointer;
+}
+.dashboard section {
+  min-width: 0;
+  padding: 18px;
+  border: 1px solid var(--border);
+  border-radius: 15px;
+}
+.dashboard h3 { margin: 0 0 12px; font-size: 1em; color: var(--text-h); }
+.dashboard strong { color: var(--text-h); font-weight: 600; }
+.dashboard small { display: block; margin-top: 4px; }
+.stats-grid, .stats-cards, .stats-stack {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.stats-stack { grid-template-columns: minmax(0, 1fr); }
+.stats-cards { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.stats-cards section { background: var(--accent-bg); }
+.stats-cards strong { display: block; font-size: clamp(1.45rem, 3vw, 2rem); margin-top: 8px; }
+.stats-line { display: flex; gap: 10px; align-items: center; justify-content: space-between; }
+.stats-line span { flex-shrink: 0; color: var(--text-h); }
+.stats-entry { padding: 14px 0; border-top: 1px solid var(--border); }
+.stats-scroll { max-height: 250px; overflow-y: auto; }
+.stats-bar + .stats-bar { margin-top: 14px; }
+.stats-track { margin-top: 6px; height: 8px; background: var(--border); border-radius: 8px; }
+.stats-track div { background: var(--accent); height: 100%; border-radius: inherit; }
+.stats-grid:last-child .stats-bar:nth-child(2) .stats-track div { background: #149987; }
+.dashboard p { margin-bottom: 16px; }
+@media (max-width: 820px) {
+  .stats-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stats-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 480px) {
+  .modes { gap: 5px; }
+  .modes button { padding: 8px; font-size: .88rem; }
+  .dashboard section { padding: 12px; }
+  .stats-line { flex-wrap: wrap; }
+  .stats-cards { gap: 8px; }
+}

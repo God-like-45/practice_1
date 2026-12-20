@@ -3,3 +3,6 @@ uvicorn[standard]
 python-dotenv
 pydantic
 httpx
+google-genai
+groq
+SQLAlchemy>=2.0

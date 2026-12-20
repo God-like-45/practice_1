@@ -3,6 +3,7 @@
 __pycache__/
 *.py[cod]
 .pytest_cache/
+backend/history.sqlite3*
 
 # Environment variables and secrets
 .env
